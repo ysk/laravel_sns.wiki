@@ -1,5 +1,3 @@
-■URL
-http://ikdysk-dev-app.herokuapp.com/
 
 ■使用技術一覧
 HTML/CSS
