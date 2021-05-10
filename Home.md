@@ -6,8 +6,6 @@ http://ikdysk-dev-app.herokuapp.com/
 ![ER図](https://user-images.githubusercontent.com/187446/117679861-9a5ab980-b1eb-11eb-8673-879fe8b40603.png)ER図
 https://lucid.app/lucidchart/73328afc-2054-496c-a5a1-f53b0e4be1f7/view?page=FN~x5hayJsmX#
 
-***
-
 # 使用技術一覧
 
 ## フロントエンド
@@ -30,14 +28,9 @@ https://lucid.app/lucidchart/73328afc-2054-496c-a5a1-f53b0e4be1f7/view?page=FN~x
 * SendGrid
 * Google API Console
 
-***
-
 # 今後追加したい機能など
 
 * 退会処理
 * 検索機能
 * カテゴリ設定
 * マイページの充実（アバターの設定やプロフィールなど）
-
-***
-
