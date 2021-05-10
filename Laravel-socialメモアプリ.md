@@ -11,8 +11,10 @@ https://lucid.app/lucidchart/73328afc-2054-496c-a5a1-f53b0e4be1f7/view?page=FN~x
 # 使用技術一覧
 
 ## フロントエンド
-* HTML/CSS
+* HTML
+* CSS
 * Vue.js
+* Bootstrap Material Design 
 
 ## バックエンド
 * Laravel
