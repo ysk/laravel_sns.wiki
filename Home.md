@@ -32,7 +32,7 @@ https://lucid.app/lucidchart/73328afc-2054-496c-a5a1-f53b0e4be1f7/view?page=FN~x
 * Google API Console
 
 # 今後追加したい機能など
-
+* SSL対応
 * 退会処理
 * 検索機能
 * カテゴリ設定
