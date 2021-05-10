@@ -1,7 +1,7 @@
 # アプリURL
 http://ikdysk-dev-app.herokuapp.com/
 
-#リポジトリ
+# リポジトリ
 https://github.com/ysk/laravel_sns
 
 # ER図
