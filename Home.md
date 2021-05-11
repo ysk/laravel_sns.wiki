@@ -6,7 +6,7 @@ https://github.com/ysk/laravel_sns
 
 # ER図
 
-![ER図](https://user-images.githubusercontent.com/187446/117679861-9a5ab980-b1eb-11eb-8673-879fe8b40603.png)ER図
+![ER図](https://user-images.githubusercontent.com/187446/117757487-2b1cae00-b25b-11eb-9acf-daf29da775e7.png)ER図
 https://lucid.app/lucidchart/73328afc-2054-496c-a5a1-f53b0e4be1f7/view?page=FN~x5hayJsmX#
 
 # 使用技術一覧
